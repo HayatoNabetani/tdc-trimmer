@@ -38,7 +38,7 @@ export const SPECIAL_PERIODS: SpecialPeriod[] = [
     id: 'special-2026-2027-new-year',
     name: '特別料金',
     start: '2026-12-26',
-    end: '2027-01-04',
+    end: '2027-01-05',
     surcharge: SURCHARGE_660,
   },
 ];
