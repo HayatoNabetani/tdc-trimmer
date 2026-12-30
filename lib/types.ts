@@ -69,7 +69,7 @@ export interface SpecialPeriod {
   end: string; // 'YYYY-MM-DD'（inclusive・最終宿泊日）
   // 方式A：1泊単価の上書き
   perNight?: Record<PricedSize, number>;
-  // 方式B：通常料金への加算（今回の運用はこちら：+550/泊）
+  // 方式B：通常料金への加算（今回の運用はこちら：+550/泊、年末年始は+660/泊）
   surcharge?: Record<PricedSize, number>;
   // 任意：日帰りにも特別料金を適用する場合（半日加算には適用しない）
   daycare?: Record<PricedSize, number>;
